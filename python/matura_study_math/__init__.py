@@ -26,7 +26,7 @@ from .recruitment import composite_index, marginal_roi, normalise_weights
 
 #: Size of the question bank this planning maths was written alongside, as a
 #: bare statistic. No question from it appears in this package.
-QUESTION_BANK_SIZE = 79139
+QUESTION_BANK_SIZE = 78951
 
 __version__ = "0.1.0"
 

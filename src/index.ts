@@ -14,4 +14,4 @@ export * from "./fsrs.ts";
  * Size of the question bank this planning maths was written alongside, as a
  * bare statistic. No question from it appears in this package.
  */
-export const QUESTION_BANK_SIZE = 79139;
+export const QUESTION_BANK_SIZE = 78951;

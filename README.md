@@ -8,7 +8,7 @@ review load up to exam day.
 
 The package contains planning mathematics only. There is no exam content in it:
 no questions, no excerpts, no answer keys. The one exam-adjacent number here is
-`QUESTION_BANK_SIZE = 79139`, a bare count.
+`QUESTION_BANK_SIZE = 78951`, a bare count.
 
 Zero runtime dependencies on both sides. TypeScript needs Bun (or any runner
 that imports `.ts` directly); Python needs the standard library and 3.11+.
