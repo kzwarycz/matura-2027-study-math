@@ -1,0 +1,108 @@
+{
+  "thresholds": [
+    {
+      "options": 2,
+      "fairPenalty": 1,
+      "breakEvenProbability": 0.5
+    },
+    {
+      "options": 3,
+      "fairPenalty": 0.5,
+      "breakEvenProbability": 0.3333333333333333
+    },
+    {
+      "options": 4,
+      "fairPenalty": 0.3333333333333333,
+      "breakEvenProbability": 0.25
+    },
+    {
+      "options": 5,
+      "fairPenalty": 0.25,
+      "breakEvenProbability": 0.2
+    }
+  ],
+  "decisions": [
+    {
+      "options": 4,
+      "eliminated": 0,
+      "expected": {
+        "effectiveOptions": 4,
+        "blindProbability": 0.25,
+        "breakEvenProbability": 0.25,
+        "expectedValueOfGuessing": 0,
+        "shouldGuess": false
+      }
+    },
+    {
+      "options": 4,
+      "eliminated": 1,
+      "expected": {
+        "effectiveOptions": 3,
+        "blindProbability": 0.3333333333333333,
+        "breakEvenProbability": 0.25,
+        "expectedValueOfGuessing": 0.11111111111111108,
+        "shouldGuess": true
+      }
+    },
+    {
+      "options": 4,
+      "eliminated": 2,
+      "expected": {
+        "effectiveOptions": 2,
+        "blindProbability": 0.5,
+        "breakEvenProbability": 0.25,
+        "expectedValueOfGuessing": 0.33333333333333337,
+        "shouldGuess": true
+      }
+    },
+    {
+      "options": 5,
+      "eliminated": 0,
+      "p": 0.25,
+      "expected": {
+        "effectiveOptions": 5,
+        "blindProbability": 0.2,
+        "breakEvenProbability": 0.2,
+        "expectedValueOfGuessing": 0.0625,
+        "shouldGuess": true
+      }
+    },
+    {
+      "options": 5,
+      "eliminated": 0,
+      "p": 0.21,
+      "expected": {
+        "effectiveOptions": 5,
+        "blindProbability": 0.2,
+        "breakEvenProbability": 0.2,
+        "expectedValueOfGuessing": 0.012499999999999983,
+        "shouldGuess": true
+      }
+    },
+    {
+      "options": 3,
+      "eliminated": 0,
+      "penalty": 0,
+      "expected": {
+        "effectiveOptions": 3,
+        "blindProbability": 0.3333333333333333,
+        "breakEvenProbability": 0,
+        "expectedValueOfGuessing": 0.3333333333333333,
+        "shouldGuess": true
+      }
+    },
+    {
+      "options": 2,
+      "eliminated": 0,
+      "penalty": 1,
+      "p": 0.6,
+      "expected": {
+        "effectiveOptions": 2,
+        "blindProbability": 0.5,
+        "breakEvenProbability": 0.5,
+        "expectedValueOfGuessing": 0.19999999999999996,
+        "shouldGuess": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "profiles": {
+    "stem-politechnika": {
+      "matematyka-rozszerzona": 0.5,
+      "fizyka-rozszerzona": 0.3,
+      "polski-podstawowy": 0.1,
+      "angielski-podstawowy": 0.1
+    },
+    "stem-politechnika-x100": {
+      "matematyka-rozszerzona": 50,
+      "fizyka-rozszerzona": 30,
+      "polski-podstawowy": 10,
+      "angielski-podstawowy": 10
+    },
+    "med-biol-chem": {
+      "biologia-rozszerzona": 1,
+      "chemia-rozszerzona": 1,
+      "matematyka-podstawowa": 0.3,
+      "angielski-rozszerzony": 0.1
+    }
+  },
+  "scores": {
+    "matematyka-rozszerzona": 72,
+    "fizyka-rozszerzona": 64,
+    "polski-podstawowy": 81,
+    "angielski-podstawowy": 90,
+    "biologia-rozszerzona": 58,
+    "chemia-rozszerzona": 66,
+    "matematyka-podstawowa": 88,
+    "angielski-rozszerzony": 77
+  },
+  "compositeIndex": [
+    {
+      "profile": "stem-politechnika",
+      "expected": 72.30000000000001
+    },
+    {
+      "profile": "stem-politechnika-x100",
+      "expected": 72.30000000000001
+    },
+    {
+      "profile": "med-biol-chem",
+      "expected": 65.875
+    }
+  ],
+  "normaliseWeights": [
+    {
+      "profile": "stem-politechnika",
+      "expected": {
+        "matematyka-rozszerzona": 0.5,
+        "fizyka-rozszerzona": 0.3,
+        "polski-podstawowy": 0.1,
+        "angielski-podstawowy": 0.1
+      }
+    },
+    {
+      "profile": "stem-politechnika-x100",
+      "expected": {
+        "matematyka-rozszerzona": 0.5,
+        "fizyka-rozszerzona": 0.3,
+        "polski-podstawowy": 0.1,
+        "angielski-podstawowy": 0.1
+      }
+    },
+    {
+      "profile": "med-biol-chem",
+      "expected": {
+        "biologia-rozszerzona": 0.4166666666666667,
+        "chemia-rozszerzona": 0.4166666666666667,
+        "matematyka-podstawowa": 0.125,
+        "angielski-rozszerzony": 0.04166666666666667
+      }
+    }
+  ],
+  "marginalRoi": [
+    {
+      "profile": "stem-politechnika",
+      "hoursPerPoint": {},
+      "expected": [
+        {
+          "subject": "matematyka-rozszerzona",
+          "pointsPerPercent": 0.5
+        },
+        {
+          "subject": "fizyka-rozszerzona",
+          "pointsPerPercent": 0.3
+        },
+        {
+          "subject": "angielski-podstawowy",
+          "pointsPerPercent": 0.1
+        },
+        {
+          "subject": "polski-podstawowy",
+          "pointsPerPercent": 0.1
+        }
+      ]
+    },
+    {
+      "profile": "stem-politechnika",
+      "hoursPerPoint": {
+        "matematyka-rozszerzona": 2.5,
+        "fizyka-rozszerzona": 3,
+        "polski-podstawowy": 4,
+        "angielski-podstawowy": 1.5
+      },
+      "expected": [
+        {
+          "subject": "matematyka-rozszerzona",
+          "pointsPerPercent": 0.5,
+          "hoursPerPoint": 2.5,
+          "pointsPerHour": 0.2
+        },
+        {
+          "subject": "fizyka-rozszerzona",
+          "pointsPerPercent": 0.3,
+          "hoursPerPoint": 3,
+          "pointsPerHour": 0.09999999999999999
+        },
+        {
+          "subject": "angielski-podstawowy",
+          "pointsPerPercent": 0.1,
+          "hoursPerPoint": 1.5,
+          "pointsPerHour": 0.06666666666666667
+        },
+        {
+          "subject": "polski-podstawowy",
+          "pointsPerPercent": 0.1,
+          "hoursPerPoint": 4,
+          "pointsPerHour": 0.025
+        }
+      ]
+    },
+    {
+      "profile": "med-biol-chem",
+      "hoursPerPoint": {},
+      "expected": [
+        {
+          "subject": "biologia-rozszerzona",
+          "pointsPerPercent": 0.4166666666666667
+        },
+        {
+          "subject": "chemia-rozszerzona",
+          "pointsPerPercent": 0.4166666666666667
+        },
+        {
+          "subject": "matematyka-podstawowa",
+          "pointsPerPercent": 0.125
+        },
+        {
+          "subject": "angielski-rozszerzony",
+          "pointsPerPercent": 0.04166666666666667
+        }
+      ]
+    }
+  ]
+}

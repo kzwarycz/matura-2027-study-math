@@ -1,0 +1,82 @@
+{
+  "session": {
+    "writtenStart": "2027-05-04",
+    "writtenEnd": "2027-05-24",
+    "oralStart": "2027-05-06",
+    "oralEnd": "2027-05-31",
+    "results": "2027-07-09"
+  },
+  "subjectExamDate": {
+    "polski": "2027-05-04",
+    "matematyka": "2027-05-05",
+    "jezyk-obcy": "2027-05-06"
+  },
+  "daysUntil": [
+    {
+      "reference": "2026-12-22",
+      "milestone": "writtenStart",
+      "expected": 133
+    },
+    {
+      "reference": "2026-12-22",
+      "milestone": "results",
+      "expected": 199
+    },
+    {
+      "reference": "2027-05-04",
+      "milestone": "writtenStart",
+      "expected": 0
+    },
+    {
+      "reference": "2027-06-01",
+      "milestone": "oralEnd",
+      "expected": -1
+    },
+    {
+      "reference": "2027-01-01",
+      "milestone": "oralStart",
+      "expected": 125
+    },
+    {
+      "reference": "2027-01-01",
+      "milestone": "writtenEnd",
+      "expected": 143
+    }
+  ],
+  "studyDaysRemaining": [
+    {
+      "reference": "2026-12-22",
+      "target": "2027-05-04",
+      "blackout": [
+        "2026-12-25",
+        "2026-12-26",
+        "2027-01-01"
+      ],
+      "expected": 130
+    },
+    {
+      "reference": "2026-12-22",
+      "target": "2027-05-04",
+      "blackout": [],
+      "expected": 133
+    },
+    {
+      "reference": "2027-04-01",
+      "target": "2027-04-08",
+      "blackout": [
+        "2027-03-30",
+        "2027-04-04",
+        "2027-04-04",
+        "2027-04-08",
+        "2027-05-01"
+      ],
+      "expected": 5
+    },
+    {
+      "reference": "2027-05-10",
+      "target": "2027-05-04",
+      "blackout": [],
+      "expected": 0
+    }
+  ]
+}

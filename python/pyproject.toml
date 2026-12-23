@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "matura-study-math"
+version = "0.1.0"
+description = "Planning mathematics for the CKE 2027 Matura session: countdown, recruitment index, study ROI, negative-marking expected value and FSRS-5 load projection."
+readme = "../README.md"
+license = { text = "MIT" }
+authors = [{ name = "KZ Labs" }]
+requires-python = ">=3.11"
+dependencies = []
+keywords = ["matura", "cke", "spaced-repetition", "fsrs", "exam-planning"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Education",
+]
+
+[project.urls]
+Homepage = "https://github.com/kzwarycz/matura-2027-study-math"
+
+[tool.hatch.build.targets.wheel]
+packages = ["matura_study_math"]
